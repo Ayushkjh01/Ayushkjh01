@@ -9,33 +9,9 @@
   </p>
 </div>
 
-```text
-       .----------------------------.       ayush@JSS-Bangalore ----------------------------------
-      /  ________________________  /|       OS ............... macOS (Darwin arm64)
-     /  /  >_ npm run dev        / / |      Role ............. Full-Stack & Backend Engineer
-    /  /  [+] Building apps...   / /  |     College .......... JSS Acad. of Tech. Education, B'lore
-   /  /  const dev = new Dev();  / /   |    Status ........... CS & Engineering Undergrad
-  /  /  dev.code({ mode: 100 });/ /    |
- /  /    console.log('Ready!'); / /     |   - Experience & Highlights ----------------------------
-/  /___________________________/ /      |   Achievement ...... Shortlisted - 48h Int. Hackathon @ NHCE
-|______________________________|/ (☕)  |    Building ......... Full-Stack Apps (Next.js & Node.js)
-     \________________________/   (___) |   Open For ......... Hackathons & Engineering Collabs
-    [==========================]        |
-  --------------------------------------|   - Tech Stack -----------------------------------------
-  | [esc]  [F1-F12]            [delete] |   Languages ........ TypeScript, JavaScript, Python, Java, C
-  | [tab]   Q  W  E  R  T  Y   [return] |   Frameworks ....... Next.js, React, Node.js, Tailwind CSS
-  | [caps]  A  S  D  F  G  H   [return] |   Tools & Cloud .... Git, GitHub, Docker, Vercel
-  | [shift]  Z  X  C  V  B  N   [shift] |
-  | [fn] [ctrl] [opt ⌥] [cmd ⌘] [SPACE] |   - Featured Projects ----------------------------------
-  ======================================    HH_GOA ........... Full-stack web app (Next.js, TS)
-   \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\      Referease ........ Referral marketplace platform (React, Node)
-    ===================================     VigilOS .......... System & OS-level collaborative project
-    | MacBook Pro Workstation // Lab   |
-    -----------------------------------     - Contact & Socials ----------------------------------
-                                            Email ............ ayushkrj01@gmail.com
-                                            LinkedIn ......... linkedin.com/in/ayush-kumar-967346410/
-                                            GitHub ........... github.com/Ayushkjh01
-```
+<div align="center">
+  <img alt="Ayush Kumar — GitHub Profile Card" src="light_mode.svg" />
+</div>
 
 ---
 
@@ -43,7 +19,7 @@
 
 - 🎓 **Education**: Computer Science & Engineering Undergrad at **JSS Academy of Technical Education, Bangalore**.
 - 💻 **Focus**: Full-Stack Web Development, Robust Backend Systems & Scalable Architectures.
-- 🏆 **Highlight**: Shortlisted & competed in a **48-hour International Hackathon** at New Horizon College of Engineering.
+- 🏆 **Highlight**: Finalist at a **48-hour International Hackathon** at New Horizon College of Engineering.
 - 🛠️ **Currently Building**: Full-stack applications.
 - 🤝 **Collaboration**: Excited to collaborate on hackathons, open-source projects, and high-impact engineering ideas!
 
@@ -52,11 +28,11 @@
 ### 🛠️ Tech Stack
 
 #### **Languages**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 #### **Frameworks & Libraries**
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -76,9 +52,10 @@
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **🌐 HH_GOA** | Full-stack web application designed for seamless user interaction and responsive performance. | `Next.js` `TypeScript` `Tailwind CSS` | [View Repo ↗](https://github.com/Ayushkjh01/HH_GOA) |
-| **🤝 IV-Bits / Referease** | Referral bridge and marketplace platform facilitating effortless networking and referral exchanges. | `React` `Node.js` `TypeScript` | [View Repo ↗](https://github.com/Ayushkjh01/Referease) |
-| **⚙️ VigilOS** | System and OS-level collaborative project delving into low-level systems execution and management. | `C` `Linux` `Systems` | [View Repo ↗](https://github.com/Ayushkjh01/VigilOS) |
+| **🛡️ SentinelX** | Multi-platform cybersecurity and anti-phishing shield with Explainable AI (XAI) link screening, age-differentiated modes (Senior 60+ with voice alerts & Standard), an Android URL accessibility service, and Twilio emergency guardian alerts. | `JavaScript` `FastAPI` `Flutter` `Node.js` | [View Repo ↗](https://github.com/Ayushkjh01/SentinelX) |
+| **🔍 VigilOS** | Autonomous 9-agent AI platform for financial crime investigation (48h international hackathon finalist). Combines XGBoost fraud scoring, Neo4j mule-ring graph tracing, ChromaDB compliance RAG, and a Gemini 1.5 Flash copilot. | `TypeScript` `Python` `React` `FastAPI` `Neo4j` | [View Repo ↗](https://github.com/Ayushkjh01/VigilOS-) |
+| **🏥 MediBridge_java_oops** | Multilingual healthcare platform connecting doctors, ASHA workers, and patients on a shared care record across 5 Indian languages. Features critical-care triage, AI clinical summaries, medication tracking, emergency blood/organ donor matching, and consent-first alerts. | `Java 24` `Pure OOP` `Gemini AI` `Docker` | [View Repo ↗](https://github.com/Ayushkjh01/MediBridge_java_oops) · [Live ↗](https://medibridge-java-oop.onrender.com/) |
+| **⚙️ CodeSweep** | Three custom LLVM 21 IR compiler passes (`inst-stats`, `dead-elim`, `loop-report`) written from scratch in C++17 as loadable New Pass Manager plugins to profile instructions, eliminate dead code after `mem2reg`, and analyze loop nesting on C++ programs. | `C++17` `LLVM 21` `CMake` | [View Repo ↗](https://github.com/Ayushkjh01/CodeSweep) |
 
 ---
 
