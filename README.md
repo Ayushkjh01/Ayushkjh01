@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm <a href="https://github.com/Ayushkjh01">Ayush</a> 👋</h1>
-  <p><strong>Computer Science & Engineering Undergrad | Full-Stack & Backend Engineer | Hackathon Enthusiast</strong></p>
+  <p><strong>Computer Science & Engineering Undergrad | Full-Stack & Backend  Engineer | Hackathon Enthusiast</strong></p>
 
   <p>
     <a href="https://github.com/Ayushkjh01?tab=followers"><img src="https://img.shields.io/github/followers/Ayushkjh01?style=flat-square&color=blue&label=Followers" alt="Followers" /></a>
@@ -51,11 +51,10 @@
 ### 🛠️ Tech Stack
 
 #### **Languages**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 
 #### **Frameworks & Libraries**
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
