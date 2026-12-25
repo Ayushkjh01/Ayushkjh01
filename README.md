@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm <a href="https://github.com/Ayushkjh01">Ayush</a> 👋</h1>
-  <p><strong>Computer Science & Engineering Undergrad | Full-Stack & Backend Engineer | Hackathon Enthusiast</strong></p>
+  <p><strong>Computer Science & Engineering Undergrad | Full-Stack Developer | Hackathon Enthusiast</strong></p>
 
   <p>
     <a href="https://github.com/Ayushkjh01?tab=followers"><img src="https://img.shields.io/github/followers/Ayushkjh01?style=flat-square&color=blue&label=Followers" alt="Followers" /></a>
