@@ -73,11 +73,11 @@
 
 ### 🌟 Featured Projects
 
-| Project | Description | Tech Stack | Repository |
+| Project | Description | Repository |
 | :--- | :--- | :--- | :--- |
-| **🌐 HH_GOA** | Full-stack web application designed for seamless user interaction and responsive performance. | `Next.js` `TypeScript` `Tailwind CSS` | [View Repo ↗](https://github.com/Ayushkjh01/HH_GOA) |
-| **🤝 IV-Bits / Referease** | Referral bridge and marketplace platform facilitating effortless networking and referral exchanges. | `React` `Node.js` `TypeScript` | [View Repo ↗](https://github.com/Ayushkjh01/Referease) |
-| **⚙️ VigilOS** | System and OS-level collaborative project delving into low-level systems execution and management. | `C` `Linux` `Systems` | [View Repo ↗](https://github.com/Ayushkjh01/VigilOS) |
+| **🌐 HH_GOA** | Full-stack web application designed for seamless user interaction and responsive performance. | [View Repo ↗](https://github.com/Ayushkjh01/HH_GOA) |
+| **🤝 IV-Bits / Referease** | Referral bridge and marketplace platform facilitating effortless networking and referral exchanges. | [View Repo ↗](https://github.com/Ayushkjh01/Referease) |
+| **⚙️ VigilOS** | System and OS-level collaborative project delving into low-level systems execution and management. | [View Repo ↗](https://github.com/Ayushkjh01/VigilOS) |
 
 ---
 
