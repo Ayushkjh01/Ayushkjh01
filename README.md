@@ -1,10 +1,11 @@
 <div align="center">
   <h1>Hi there, I'm <a href="https://github.com/Ayushkjh01">Ayush</a> 👋</h1>
-  <p><strong>Computer Science & Engineering Undergrad | Full-Stack & Backend  Engineer | Hackathon Enthusiast</strong></p>
+  <p><strong>Computer Science & Engineering Undergrad | Full-Stack & Backend Engineer | Hackathon Enthusiast</strong></p>
 
   <p>
     <a href="https://github.com/Ayushkjh01?tab=followers"><img src="https://img.shields.io/github/followers/Ayushkjh01?style=flat-square&color=blue&label=Followers" alt="Followers" /></a>
     <a href="https://github.com/Ayushkjh01"><img src="https://img.shields.io/github/stars/Ayushkjh01?style=flat-square&color=yellow&label=Stars" alt="Stars" /></a>
+    <img src="https://komarev.com/ghpvc/?username=Ayushkjh01&style=flat-square&color=brightgreen&label=Profile+Views" alt="Profile Views" />
   </p>
 </div>
 
@@ -43,7 +44,7 @@
 - 🎓 **Education**: Computer Science & Engineering Undergrad at **JSS Academy of Technical Education, Bangalore**.
 - 💻 **Focus**: Full-Stack Web Development, Robust Backend Systems & Scalable Architectures.
 - 🏆 **Highlight**: Shortlisted & competed in a **48-hour International Hackathon** at New Horizon College of Engineering.
-- 🛠️ **Currently Building**: Full-stack applications with Next.js, TypeScript & Node.js.
+- 🛠️ **Currently Building**: Full-stack applications.
 - 🤝 **Collaboration**: Excited to collaborate on hackathons, open-source projects, and high-impact engineering ideas!
 
 ---
