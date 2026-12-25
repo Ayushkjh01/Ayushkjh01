@@ -52,10 +52,11 @@
 ### 🛠️ Tech Stack
 
 #### **Languages**
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 
 #### **Frameworks & Libraries**
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -73,11 +74,11 @@
 
 ### 🌟 Featured Projects
 
-| Project | Description | Repository |
+| Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **🌐 HH_GOA** | Full-stack web application designed for seamless user interaction and responsive performance. | [View Repo ↗](https://github.com/Ayushkjh01/HH_GOA) |
-| **🤝 IV-Bits / Referease** | Referral bridge and marketplace platform facilitating effortless networking and referral exchanges. | [View Repo ↗](https://github.com/Ayushkjh01/Referease) |
-| **⚙️ VigilOS** | System and OS-level collaborative project delving into low-level systems execution and management. | [View Repo ↗](https://github.com/Ayushkjh01/VigilOS) |
+| **🌐 HH_GOA** | Full-stack web application designed for seamless user interaction and responsive performance. | `Next.js` `TypeScript` `Tailwind CSS` | [View Repo ↗](https://github.com/Ayushkjh01/HH_GOA) |
+| **🤝 IV-Bits / Referease** | Referral bridge and marketplace platform facilitating effortless networking and referral exchanges. | `React` `Node.js` `TypeScript` | [View Repo ↗](https://github.com/Ayushkjh01/Referease) |
+| **⚙️ VigilOS** | System and OS-level collaborative project delving into low-level systems execution and management. | `C` `Linux` `Systems` | [View Repo ↗](https://github.com/Ayushkjh01/VigilOS) |
 
 ---
 
